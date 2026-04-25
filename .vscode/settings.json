@@ -1,0 +1,27 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "d:\\downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\javafx.base.jar",
+        "d:\\downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\javafx.controls.jar",
+        "d:\\downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\javafx.fxml.jar",
+        "d:\\downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\javafx.graphics.jar",
+        "d:\\downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\javafx.media.jar",
+        "d:\\downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\javafx.swing.jar",
+        "d:\\downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\javafx.web.jar",
+        "d:\\downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\javafx-swt.jar",
+        "d:\\downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\jdk.jsobject.jar",
+        "d:\\downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\jfx.incubator.input.jar",
+        "d:\\downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\jfx.incubator.richtext.jar",
+        "d:\\downloads\\JAVAFX\\lib\\javafx.base.jar",
+        "d:\\downloads\\JAVAFX\\lib\\javafx.controls.jar",
+        "d:\\downloads\\JAVAFX\\lib\\javafx.fxml.jar",
+        "d:\\downloads\\JAVAFX\\lib\\javafx.graphics.jar",
+        "d:\\downloads\\JAVAFX\\lib\\javafx.media.jar",
+        "d:\\downloads\\JAVAFX\\lib\\javafx.swing.jar",
+        "d:\\downloads\\JAVAFX\\lib\\javafx.web.jar",
+        "d:\\downloads\\JAVAFX\\lib\\javafx-swt.jar",
+        "d:\\downloads\\JAVAFX\\lib\\jdk.jsobject.jar",
+        "d:\\downloads\\JAVAFX\\lib\\jfx.incubator.input.jar",
+        "d:\\downloads\\JAVAFX\\lib\\jfx.incubator.richtext.jar"
+    ]
+}
